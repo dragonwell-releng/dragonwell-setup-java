@@ -4028,6 +4028,36 @@
         }
       }
     },
+    "8.31.30" : {
+      "linux" : {
+        "aarch64" : {
+          "Extended" : {
+            "sha256" : "a4b6fd6946f15b356f43fb45edafaac17f36a9bfbebde06043a6fdda11a14632",
+            "name" : "Alibaba_Dragonwell_Extended_8.31.30_aarch64_linux.tar.gz",
+            "content_type" : "application/zip",
+            "download_url" : "https://github.com/dragonwell-project/dragonwell8/releases/download/dragonwell-extended-8.31.30_jdk8u514-ga/Alibaba_Dragonwell_Extended_8.31.30_aarch64_linux.tar.gz"
+          }
+        },
+        "x64" : {
+          "Extended" : {
+            "sha256" : "029708dde5d8778331d9e3654d5658d231e47eff19e7a90cab062ee9af168265",
+            "name" : "Alibaba_Dragonwell_Extended_8.31.30_x64_linux.tar.gz",
+            "content_type" : "application/zip",
+            "download_url" : "https://github.com/dragonwell-project/dragonwell8/releases/download/dragonwell-extended-8.31.30_jdk8u514-ga/Alibaba_Dragonwell_Extended_8.31.30_x64_linux.tar.gz"
+          }
+        }
+      },
+      "windows" : {
+        "x64" : {
+          "Extended" : {
+            "sha256" : "8bb8094827dc72ec7d1e8bdd8917a65e0a46601f3d7913cd7cb6f1eff5982330",
+            "name" : "Alibaba_Dragonwell_Extended_8.31.30_x64_windows.zip",
+            "content_type" : "application/zip",
+            "download_url" : "https://github.com/dragonwell-project/dragonwell8/releases/download/dragonwell-extended-8.31.30_jdk8u514-ga/Alibaba_Dragonwell_Extended_8.31.30_x64_windows.zip"
+          }
+        }
+      }
+    },
     "8.12.13" : {
       "linux" : {
         "aarch64" : {
