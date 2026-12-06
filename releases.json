@@ -140,7 +140,7 @@
       "alpine-linux" : {
         "x64" : {
           "Standard" : {
-            "sha256" : "81342d20db8a18575088131a8ddb26c436705f54b56b562827958906d9808758",
+            "sha256" : "babdeff4b1db632fd7a432d9f1bac500ddf65fbdb9344a94ee7fbd8490499fb6",
             "name" : "Alibaba_Dragonwell_Standard_11.0.33.1.29.1_x64_alpine-linux.tar.gz",
             "content_type" : "application/zip",
             "download_url" : "https://github.com/dragonwell-project/dragonwell11/releases/download/dragonwell-standard-11.0.33.1.29%2B1_jdk-11.0.33.1-ga/Alibaba_Dragonwell_Standard_11.0.33.1.29.1_x64_alpine-linux.tar.gz"
@@ -150,7 +150,7 @@
       "linux" : {
         "aarch64" : {
           "Standard" : {
-            "sha256" : "9c8b91cfcab50433d7c6dbb93bd43c070a80740e6cb92b7395e3ece18b73ee86",
+            "sha256" : "43962e8216ffa1bc259079d27af8f0cecf0c0514e1c0983c2f611cf8ae62e874",
             "name" : "Alibaba_Dragonwell_Standard_11.0.33.1.29.1_aarch64_linux.tar.gz",
             "content_type" : "application/zip",
             "download_url" : "https://github.com/dragonwell-project/dragonwell11/releases/download/dragonwell-standard-11.0.33.1.29%2B1_jdk-11.0.33.1-ga/Alibaba_Dragonwell_Standard_11.0.33.1.29.1_aarch64_linux.tar.gz"
@@ -158,7 +158,7 @@
         },
         "x64" : {
           "Standard" : {
-            "sha256" : "85b7e3fe3cbd09f20162d9676e7c62849832cdec92fcb9204ee53528fc759f8d",
+            "sha256" : "b2c4cee901a0c0e27baf0b64617feee27c735a1953675321b7d4ecd1c7daf628",
             "name" : "Alibaba_Dragonwell_Standard_11.0.33.1.29.1_x64_linux.tar.gz",
             "content_type" : "application/zip",
             "download_url" : "https://github.com/dragonwell-project/dragonwell11/releases/download/dragonwell-standard-11.0.33.1.29%2B1_jdk-11.0.33.1-ga/Alibaba_Dragonwell_Standard_11.0.33.1.29.1_x64_linux.tar.gz"
@@ -168,7 +168,7 @@
       "windows" : {
         "x64" : {
           "Standard" : {
-            "sha256" : "f6d028b6f3f66bcfa511dc8d0b1d37ce8e70b2b2f92418296389a94e38eba2f7",
+            "sha256" : "ebec8827a2f2032d524b8322dfcd8a01d6f7df00fddfb0b7e73f7cce280a96e5",
             "name" : "Alibaba_Dragonwell_Standard_11.0.33.1.29.1_x64_windows.zip",
             "content_type" : "application/zip",
             "download_url" : "https://github.com/dragonwell-project/dragonwell11/releases/download/dragonwell-standard-11.0.33.1.29%2B1_jdk-11.0.33.1-ga/Alibaba_Dragonwell_Standard_11.0.33.1.29.1_x64_windows.zip"
@@ -880,7 +880,7 @@
       "alpine-linux" : {
         "x64" : {
           "Extended" : {
-            "sha256" : "9681f2e1c20946d52c4cfb3ad8e98b1a3ae5e671c3d88e112b4a7ba026ba4402",
+            "sha256" : "3e716bf2775e363a0c0f2ba4a4e83b9c309cbb98454e2328c8290995ea4fedb2",
             "name" : "Alibaba_Dragonwell_Extended_11.0.33.1.30.1_x64_alpine-linux.tar.gz",
             "content_type" : "application/zip",
             "download_url" : "https://github.com/dragonwell-project/dragonwell11/releases/download/dragonwell-extended-11.0.33.1.30%2B1_jdk-11.0.33.1-ga/Alibaba_Dragonwell_Extended_11.0.33.1.30.1_x64_alpine-linux.tar.gz"
@@ -890,7 +890,7 @@
       "linux" : {
         "aarch64" : {
           "Extended" : {
-            "sha256" : "b4974accb3383fe5c38ddfe649f36df71fda77da5b17168f383e166780d610ea",
+            "sha256" : "3ee6525a1c38a6565ef20ea2692b2656e2c92ab64a3b185bec2a77d6dba304c6",
             "name" : "Alibaba_Dragonwell_Extended_11.0.33.1.30.1_aarch64_linux.tar.gz",
             "content_type" : "application/zip",
             "download_url" : "https://github.com/dragonwell-project/dragonwell11/releases/download/dragonwell-extended-11.0.33.1.30%2B1_jdk-11.0.33.1-ga/Alibaba_Dragonwell_Extended_11.0.33.1.30.1_aarch64_linux.tar.gz"
@@ -898,7 +898,7 @@
         },
         "x64" : {
           "Extended" : {
-            "sha256" : "59ac586f51fa68edfbe9fad34a9622a9355b50d1ff065d24679bccd06ffff0d9",
+            "sha256" : "22d7b42002c0d4f8ece770c45d06fb902a3bf822d5f0ffb2356d7141c30c2b67",
             "name" : "Alibaba_Dragonwell_Extended_11.0.33.1.30.1_x64_linux.tar.gz",
             "content_type" : "application/zip",
             "download_url" : "https://github.com/dragonwell-project/dragonwell11/releases/download/dragonwell-extended-11.0.33.1.30%2B1_jdk-11.0.33.1-ga/Alibaba_Dragonwell_Extended_11.0.33.1.30.1_x64_linux.tar.gz"
@@ -906,7 +906,7 @@
         },
         "riscv" : {
           "Extended" : {
-            "sha256" : "ac63c87d21c3f18c8128e0d96043d09f074e68aa351ebe9c04586c98bcd5c3b7",
+            "sha256" : "7044e2a083008dbc9a33527832d65bb15ffe55966c4ea1a8b82a619f3e5f552e",
             "name" : "Alibaba_Dragonwell_Extended_11.0.33.1.30.1_riscv64_linux.tar.gz",
             "content_type" : "application/zip",
             "download_url" : "https://github.com/dragonwell-project/dragonwell11/releases/download/dragonwell-extended-11.0.33.1.30%2B1_jdk-11.0.33.1-ga/Alibaba_Dragonwell_Extended_11.0.33.1.30.1_riscv64_linux.tar.gz"
@@ -916,7 +916,7 @@
       "windows" : {
         "x64" : {
           "Extended" : {
-            "sha256" : "441744c41f3bceb7ec79a8b0da91b5a6960e026ba8889e439904f43fb57cf18f",
+            "sha256" : "0769fb724237ab179e5b8049f0858a6b00fe3ae9a02fac9d46abdca7e94098a7",
             "name" : "Alibaba_Dragonwell_Extended_11.0.33.1.30.1_x64_windows.zip",
             "content_type" : "application/zip",
             "download_url" : "https://github.com/dragonwell-project/dragonwell11/releases/download/dragonwell-extended-11.0.33.1.30%2B1_jdk-11.0.33.1-ga/Alibaba_Dragonwell_Extended_11.0.33.1.30.1_x64_windows.zip"
